@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        /* CSS - O Estilo do site */
+        :root {
+            --primary-color: #d45d79; /* Um rosa romântico */
+            --bg-color: #fff5f8; /* Fundo clarinho */
+            --text-color: #444;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Títulos Estilizados */
+        h1.main-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            padding-top: 30px;
+        }
+
+        /* Blocos de cada momento */
+        .moment-block {
+            background: white;
+            padding: 25px;
+            margin-bottom: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .moment-block:hover {
+            transform: translateY(-5px); /* Efeito suave ao passar o mouse */
+        }
+
+        /* Estilo das legendas */
+        .caption {
+            font-size: 1.3em;
+            font-weight: 500;
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        /* Estilo das Imagens e Vídeo */
+        img, video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Rodapé Final */
+        .final-message {
+            margin-top: 60px;
+            margin-bottom: 60px;
+        }
+
+        .final-message h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em;
+            color: var(--primary-color);
+            animation: heartbeat 1.5s infinite;
+        }
+
+        /* Animaçãozinha de coração batendo */
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Responsivo para celular */
+        @media (max-width: 600px) {
+            h1.main-title { font-size: 2.2em; }
+            .caption { font-size: 1.1em; }
+            .final-message h2 { font-size: 3em; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-title">Antes de dormir eu sempre penso em você e imagino coisas do tipo...</h1>
+
+        <div class="moment-block">
+            <p class="caption">
+                Você acordando com seu bafo de bode da peste
+            </p>
+            <img src="image_0.png" alt="Nós acordando">
+        </div>
+
+        <div class="moment-block">
+            <p class="caption">A gente cozinhando e queimando o arroz</p>
+            <img src="image_1.png" alt="Cozinhando">
+        </div>
+
+        <div class="moment-block">
+            <p class="caption">Viajando juntos pelo mundo...</p>
+            <img src="image_2.png" alt="Viagem Japão">
+        </div>
+
+        <div class="moment-block">
+            <p class="caption">...e curtindo a estrada só nós dois.</p>
+            <img src="image_3.png" alt="Viagem Carro">
+        </div>
+
+        <div class="moment-block">
+            <p class="caption">Eu protegendo esse cabeção seu da chuva</p>
+            <img src="image_5.png" alt="Na chuva">
+        </div>
+
+         <div class="moment-block">
+            <p class="caption">Eu perguntando de onde você tira tanta roupa e se fui eu quem comprou isso e não sei...</p>
+            <img src="image_4.png" alt="Montanha">
+        </div>
+
+        <div class="moment-block">
+            <p class="caption">E claro, esse momento nosso ❤️</p>
+            <video controls>
+                <source src="kissn.mp4" type="video/mp4">
+                Seu navegador não suporta a reprodução de vídeos.
+            </video>
+        </div>
+
+        <div class="final-message">
+            <h2>Eu te amo muito! ❤️</h2>
+        </div>
+
+    </div>
+
+</body>
+</html>
